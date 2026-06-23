@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { FaDownload } from "react-icons/fa6";
-import resume from 'C:/Users/Victus/Portfolio/Portfolio/src/assets/Resume.pdf'
+import resume from '../assets/Resume.pdf'
 export default function Navbar() {
   const [open, setOpen] = useState(false);
 
