@@ -72,18 +72,17 @@ export const projects = [
     demo: "https://netflix-clone-1jel.onrender.com",
   },
   {
-    title: "Coding Ninja Clone",
+    title: "Finance Dashboard",
 
     description:
-      "This is a clone of Coding Ninja Bootcamp, an educational platform which provide market demanding knowledge",
+      "This is a Finance Dashboard App that will track your daily expenses and source of incomes and will also provide a summarized data",
 
     image:
      coding,
 
-    tech: ["React", "Tailwind"],
+    tech: ["React", "Tailwind", "Node.jS","MongoDb","Express.js"],
 
-    github: "https://github.com/Anujgit2004/Coding-Ninja-Clone.git",
-
-    demo: "#",
+    github: "https://github.com/Anujgit2004/Finance_Dashboard.git",
+    demo: "https://finance-dashboard-q7kv.onrender.com/",
   },
 ];
